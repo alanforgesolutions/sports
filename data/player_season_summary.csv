@@ -1039,7 +1039,7 @@ season,player_id,player_name,position,team,games,total_ppr,ppr_per_game,targets,
 2024,00-0038582,Clayton Tune,QB,ARI,5,-0.08,-0.02,0.0,0.0,7.0
 2024,00-0038583,Dorian Thompson-Robinson,QB,CLE,6,17.8,2.97,0.0,0.0,21.0
 2024,00-0038589,Josh Whyle,TE,TEN,15,60.8,4.05,37.0,28.0,0.0
-2024,00-0038590,Justin Shorter,TE,LV,1,0.0,0.0,0.0,0.0,0.0
+2024,00-0038590,Justin Shorter,WR,LV,1,0.0,0.0,0.0,0.0,0.0
 2024,00-0038597,Chase Brown,RB,CIN,16,257.0,16.06,65.0,54.0,229.0
 2024,00-0038606,Parker Washington,WR,JAX,14,91.0,6.5,51.0,32.0,0.0
 2024,00-0038608,Kayshon Boutte,WR,NE,15,121.9,8.13,68.0,43.0,0.0
@@ -1591,7 +1591,7 @@ season,player_id,player_name,position,team,games,total_ppr,ppr_per_game,targets,
 2025,00-0038579,Aidan O'Connell,QB,LV,1,4.78,4.78,0.0,0.0,1.0
 2025,00-0038582,Clayton Tune,QB,GB,2,1.98,0.99,0.0,0.0,5.0
 2025,00-0038589,Josh Whyle,TE,GB,6,14.6,2.43,6.0,5.0,0.0
-2025,00-0038590,Justin Shorter,TE,LV,3,0.0,0.0,0.0,0.0,0.0
+2025,00-0038590,Justin Shorter,WR,LV,3,0.0,0.0,0.0,0.0,0.0
 2025,00-0038597,Chase Brown,RB,CIN,17,282.6,16.62,88.0,69.0,232.0
 2025,00-0038606,Parker Washington,WR,JAX,16,172.7,10.79,95.0,58.0,7.0
 2025,00-0038608,Kayshon Boutte,WR,NE,14,124.1,8.86,46.0,33.0,0.0

@@ -1847,7 +1847,7 @@ season,player_id,player_name,position,team,games,total_ppr,ppr_per_game,targets,
 2026,00-0030061,Zach Ertz,TE,PHI,6,16.4,2.73,16.0,10.0,0.0
 2026,00-0030279,Keenan Allen,WR,IND,8,81.1,10.14,58.0,40.0,0.0
 2026,00-0030279,Keenan Allen,WR,SF,6,53.3,8.88,27.0,22.0,0.0
-2026,00-0030506,Travis Kelce,TE,KC,13,170.2,13.09,81.0,55.0,1.0
+2026,00-0030506,Travis Kelce,TE,KC,14,181.4,12.96,89.0,60.0,1.0
 2026,00-0030565,Geno Smith,QB,NYJ,14,203.18,14.51,0.0,0.0,32.0
 2026,00-0031235,Odell Beckham Jr.,WR,NYG,1,0.0,0.0,1.0,0.0,0.0
 2026,00-0031236,Brandin Cooks,WR,SF,5,16.8,3.36,10.0,5.0,0.0
@@ -1870,7 +1870,7 @@ season,player_id,player_name,position,team,games,total_ppr,ppr_per_game,targets,
 2026,00-0032950,Carson Wentz,QB,MIN,4,25.94,6.48,0.0,0.0,9.0
 2026,00-0032951,Laquon Treadwell,WR,IND,14,63.9,4.56,48.0,26.0,0.0
 2026,00-0033077,Dak Prescott,QB,DAL,14,305.16,21.8,0.0,0.0,46.0
-2026,00-0033090,Hunter Henry,TE,NE,13,111.7,8.59,53.0,44.0,0.0
+2026,00-0033090,Hunter Henry,TE,NE,14,126.7,9.05,59.0,49.0,0.0
 2026,00-0033106,Jared Goff,QB,DET,14,253.7,18.12,0.0,0.0,41.0
 2026,00-0033110,Tyler Higbee,TE,LA,13,89.2,6.86,59.0,38.0,0.0
 2026,00-0033119,Jacoby Brissett,QB,ARI,8,111.16,13.89,1.0,1.0,29.0
@@ -1887,7 +1887,7 @@ season,player_id,player_name,position,team,games,total_ppr,ppr_per_game,targets,
 2026,00-0033439,Pharaoh Brown,TE,IND,3,1.7,0.57,1.0,1.0,0.0
 2026,00-0033526,Samaje Perine,RB,CIN,14,93.3,6.66,22.0,19.0,88.0
 2026,00-0033537,Deshaun Watson,QB,CLE,10,162.72,16.27,0.0,0.0,63.0
-2026,00-0033555,Mack Hollins,WR,NE,9,83.1,9.23,49.0,33.0,0.0
+2026,00-0033555,Mack Hollins,WR,NE,10,91.3,9.13,56.0,38.0,1.0
 2026,00-0033576,Eric Saubert,TE,SEA,11,14.2,1.29,9.0,5.0,0.0
 2026,00-0033589,David Moore,WR,CAR,7,3.7,0.53,4.0,1.0,0.0
 2026,00-0033662,Cooper Rush,QB,ATL,2,7.16,3.58,0.0,0.0,2.0
@@ -1895,7 +1895,7 @@ season,player_id,player_name,position,team,games,total_ppr,ppr_per_game,targets,
 2026,00-0033757,Robert Tonyan,TE,PIT,4,4.1,1.02,4.0,3.0,0.0
 2026,00-0033854,Dare Ogunbowale,RB,HOU,3,3.8,1.27,2.0,2.0,1.0
 2026,00-0033858,Jonnu Smith,TE,GB,6,18.7,3.12,11.0,8.0,0.0
-2026,00-0033873,Patrick Mahomes,QB,KC,13,240.64,18.51,0.0,0.0,37.0
+2026,00-0033873,Patrick Mahomes,QB,KC,14,247.1,17.65,0.0,0.0,40.0
 2026,00-0033881,Evan Engram,TE,DEN,14,68.1,4.86,45.0,26.0,1.0
 2026,00-0033885,David Njoku,TE,LAC,7,40.8,5.83,28.0,19.0,0.0
 2026,00-0033891,Zay Jones,WR,ARI,3,4.4,1.47,5.0,2.0,1.0
@@ -1970,7 +1970,7 @@ season,player_id,player_name,position,team,games,total_ppr,ppr_per_game,targets,
 2026,00-0036158,J.K. Dobbins,RB,DEN,10,62.5,6.25,10.0,9.0,99.0
 2026,00-0036158,J.K. Dobbins,RB,JAX,2,17.3,8.65,1.0,1.0,23.0
 2026,00-0036182,Nick Westbrook-Ikhine,WR,IND,4,0.0,0.0,3.0,0.0,0.0
-2026,00-0036187,Reggie Gilliam,RB,NE,3,3.0,1.0,3.0,2.0,0.0
+2026,00-0036187,Reggie Gilliam,RB,NE,4,3.0,0.75,3.0,2.0,0.0
 2026,00-0036212,Tua Tagovailoa,QB,ATL,1,-0.64,-0.64,0.0,0.0,0.0
 2026,00-0036223,Jonathan Taylor,RB,IND,14,246.6,17.61,58.0,44.0,251.0
 2026,00-0036244,Colby Parkinson,TE,LA,12,70.9,5.91,47.0,38.0,0.0
@@ -2010,7 +2010,7 @@ season,player_id,player_name,position,team,games,total_ppr,ppr_per_game,targets,
 2026,00-0036626,Dyami Brown,WR,WAS,8,22.9,2.86,19.0,10.0,0.0
 2026,00-0036628,John Bates,TE,WAS,10,15.2,1.52,7.0,6.0,0.0
 2026,00-0036630,Tylan Wallace,WR,CLE,9,16.7,1.86,12.0,9.0,0.0
-2026,00-0036637,Noah Gray,TE,KC,13,60.9,4.68,33.0,26.0,0.0
+2026,00-0036637,Noah Gray,TE,KC,14,63.9,4.56,36.0,28.0,0.0
 2026,00-0036646,Simi Fehoko,WR,ARI,12,28.4,2.37,22.0,10.0,3.0
 2026,00-0036741,Jack Stoll,TE,LA,1,0.0,0.0,0.0,0.0,0.0
 2026,00-0036754,Brock Wright,TE,DET,9,18.6,2.07,12.0,10.0,0.0
@@ -2020,7 +2020,7 @@ season,player_id,player_name,position,team,games,total_ppr,ppr_per_game,targets,
 2026,00-0036842,Kene Nwangwu,RB,NYJ,8,0.0,0.0,0.0,0.0,0.0
 2026,00-0036849,Tutu Atwell,WR,LA,9,30.9,3.43,22.0,12.0,0.0
 2026,00-0036862,Ben Skowronek,WR,PIT,5,13.2,2.64,5.0,4.0,0.0
-2026,00-0036875,Rhamondre Stevenson,RB,NE,13,184.3,14.18,47.0,39.0,156.0
+2026,00-0036875,Rhamondre Stevenson,RB,NE,14,200.7,14.34,54.0,43.0,179.0
 2026,00-0036876,Kylen Granson,TE,TEN,2,0.0,0.0,1.0,0.0,0.0
 2026,00-0036887,Luke Farrell,TE,SF,11,19.3,1.75,11.0,7.0,0.0
 2026,00-0036893,Najee Harris,RB,NYG,5,13.4,2.68,1.0,1.0,31.0
@@ -2094,7 +2094,7 @@ season,player_id,player_name,position,team,games,total_ppr,ppr_per_game,targets,
 2026,00-0037801,KaVontae Turpin,WR,DAL,10,39.2,3.92,14.0,6.0,7.0
 2026,00-0037805,Jeremy Ruckert,TE,NYJ,7,26.8,3.83,12.0,11.0,0.0
 2026,00-0037809,Chig Okonkwo,TE,WAS,12,80.0,6.67,65.0,41.0,0.0
-2026,00-0037816,Romeo Doubs,WR,NE,8,71.4,8.92,33.0,19.0,0.0
+2026,00-0037816,Romeo Doubs,WR,NE,9,77.1,8.57,36.0,22.0,0.0
 2026,00-0037834,Brock Purdy,QB,SF,13,298.54,22.96,0.0,0.0,56.0
 2026,00-0037838,Isaiah Likely,TE,NYG,14,207.3,14.81,113.0,73.0,0.0
 2026,00-0037840,Kyren Williams,RB,LA,14,204.7,14.62,62.0,46.0,167.0
@@ -2111,7 +2111,7 @@ season,player_id,player_name,position,team,games,total_ppr,ppr_per_game,targets,
 2026,00-0038124,Christian Watson,WR,GB,14,256.8,18.34,112.0,72.0,0.0
 2026,00-0038128,Malik Willis,QB,MIA,9,123.24,13.69,0.0,0.0,43.0
 2026,00-0038129,Cade Otton,TE,TB,13,93.4,7.18,64.0,44.0,0.0
-2026,00-0038134,Kenneth Walker III,RB,KC,10,225.9,22.59,43.0,32.0,198.0
+2026,00-0038134,Kenneth Walker III,RB,KC,11,250.7,22.79,46.0,33.0,223.0
 2026,00-0038359,Xavier Smith,WR,LA,8,25.8,3.23,8.0,6.0,4.0
 2026,00-0038389,Israel Abanikanda,RB,DAL,1,2.0,2.0,1.0,1.0,2.0
 2026,00-0038393,Dontayvion Wicks,WR,PHI,6,53.4,8.9,32.0,19.0,0.0
@@ -2122,7 +2122,7 @@ season,player_id,player_name,position,team,games,total_ppr,ppr_per_game,targets,
 2026,00-0038416,Tyson Bagent,QB,CHI,3,12.16,4.05,0.0,0.0,7.0
 2026,00-0038440,Zavier Scott,RB,CHI,4,0.0,0.0,0.0,0.0,0.0
 2026,00-0038454,Keaton Mitchell,RB,LAC,13,57.8,4.45,30.0,21.0,54.0
-2026,00-0038476,Tommy DeVito,QB,NE,6,48.62,8.1,0.0,0.0,16.0
+2026,00-0038476,Tommy DeVito,QB,NE,7,67.02,9.57,0.0,0.0,18.0
 2026,00-0038488,Brady Russell,RB,SEA,10,7.0,0.7,3.0,3.0,0.0
 2026,00-0038489,Ben VanSumeren,RB,KC,2,0.0,0.0,0.0,0.0,0.0
 2026,00-0038496,Xavier Gipson,WR,NYG,5,17.8,3.56,3.0,3.0,3.0
@@ -2150,7 +2150,7 @@ season,player_id,player_name,position,team,games,total_ppr,ppr_per_game,targets,
 2026,00-0038614,Scott Matlock,RB,LAC,3,0.0,0.0,0.0,0.0,0.0
 2026,00-0038618,Xavier Hutchinson,WR,HOU,14,122.9,8.78,83.0,45.0,4.0
 2026,00-0038619,Andrei Iosivas,WR,CIN,5,21.7,4.34,15.0,9.0,0.0
-2026,00-0038621,DeMario Douglas,WR,NE,13,124.5,9.58,63.0,42.0,1.0
+2026,00-0038621,DeMario Douglas,WR,NE,14,129.0,9.21,65.0,44.0,1.0
 2026,00-0038640,Jalen Brooks,WR,ARI,6,13.1,2.18,17.0,5.0,0.0
 2026,00-0038643,Brayden Willis,TE,SF,10,0.0,0.0,0.0,0.0,0.0
 2026,00-0038679,Tyrell Shavers,WR,BUF,5,10.0,2.0,6.0,2.0,0.0
@@ -2180,7 +2180,7 @@ season,player_id,player_name,position,team,games,total_ppr,ppr_per_game,targets,
 2026,00-0038994,Jordan Addison,WR,MIN,10,93.6,9.36,55.0,33.0,4.0
 2026,00-0038996,Tucker Kraft,TE,GB,13,111.1,8.55,67.0,46.0,4.0
 2026,00-0038997,Josh Downs,WR,IND,9,75.1,8.34,57.0,33.0,1.0
-2026,00-0038997,Josh Downs,WR,KC,5,47.8,9.56,29.0,19.0,0.0
+2026,00-0038997,Josh Downs,WR,KC,6,49.4,8.23,31.0,20.0,0.0
 2026,00-0039021,Roschon Johnson,RB,CHI,9,33.9,3.77,11.0,9.0,29.0
 2026,00-0039032,Tyjae Spears,RB,TEN,7,32.9,4.7,18.0,16.0,22.0
 2026,00-0039040,De'Von Achane,RB,MIA,3,24.6,8.2,12.0,7.0,34.0
@@ -2190,7 +2190,7 @@ season,player_id,player_name,position,team,games,total_ppr,ppr_per_game,targets,
 2026,00-0039064,Zay Flowers,WR,BAL,13,210.5,16.19,108.0,72.0,10.0
 2026,00-0039065,Sam LaPorta,TE,DET,14,136.7,9.76,83.0,54.0,1.0
 2026,00-0039066,Michael Mayer,TE,LV,14,116.8,8.34,69.0,52.0,1.0
-2026,00-0039067,Rashee Rice,WR,KC,10,109.3,10.93,60.0,45.0,0.0
+2026,00-0039067,Rashee Rice,WR,KC,11,112.0,10.18,64.0,47.0,0.0
 2026,00-0039074,Davis Allen,TE,LA,10,45.4,4.54,19.0,15.0,1.0
 2026,00-0039075,Puka Nacua,WR,LA,7,175.6,25.09,93.0,70.0,7.0
 2026,00-0039107,Stetson Bennett,QB,LA,1,1.42,1.42,0.0,0.0,1.0
@@ -2261,7 +2261,7 @@ season,player_id,player_name,position,team,games,total_ppr,ppr_per_game,targets,
 2026,00-0039880,Malik Washington,WR,MIA,11,101.56,9.23,59.0,41.0,11.0
 2026,00-0039890,Adonai Mitchell,WR,NYJ,10,91.9,9.19,57.0,27.0,0.0
 2026,00-0039893,Brian Thomas Jr.,WR,JAX,13,52.1,4.01,39.0,16.0,0.0
-2026,00-0039894,Xavier Worthy,WR,KC,13,87.1,6.7,63.0,38.0,0.0
+2026,00-0039894,Xavier Worthy,WR,KC,14,89.3,6.38,65.0,39.0,1.0
 2026,00-0039901,Keon Coleman,WR,BUF,13,91.0,7.0,51.0,30.0,0.0
 2026,00-0039910,Jayden Daniels,QB,WAS,12,190.96,15.91,0.0,0.0,69.0
 2026,00-0039912,Ben Sinnott,TE,WAS,6,20.7,3.45,9.0,7.0,0.0
@@ -2286,7 +2286,7 @@ season,player_id,player_name,position,team,games,total_ppr,ppr_per_game,targets,
 2026,00-0040126,Colston Loveland,TE,CHI,11,98.7,8.97,61.0,41.0,0.0
 2026,00-0040128,Tyler Warren,TE,IND,12,122.9,10.24,86.0,58.0,4.0
 2026,00-0040129,Emeka Egbuka,WR,TB,12,125.9,10.49,84.0,52.0,3.0
-2026,00-0040131,Kyle Williams,WR,NE,12,38.0,3.17,18.0,7.0,0.0
+2026,00-0040131,Kyle Williams,WR,NE,13,41.3,3.18,21.0,8.0,1.0
 2026,00-0040134,Pat Bryant,WR,DEN,10,132.7,13.27,51.0,39.0,1.0
 2026,00-0040138,Jaylin Noel,WR,HOU,7,66.7,9.53,23.0,19.0,4.0
 2026,00-0040142,Kaleb Johnson,RB,GB,11,35.1,3.19,7.0,2.0,67.0
@@ -2316,7 +2316,7 @@ season,player_id,player_name,position,team,games,total_ppr,ppr_per_game,targets,
 2026,00-0040259,Gage Larvadain,WR,BAL,2,0.0,0.0,0.0,0.0,0.0
 2026,00-0040265,Ja'Seem Reed,WR,CAR,1,0.0,0.0,1.0,0.0,0.0
 2026,00-0040277,Jahdae Walker,WR,CHI,9,12.0,1.33,4.0,2.0,0.0
-2026,00-0040298,Andrew Armstrong,WR,KC,9,17.2,1.91,7.0,4.0,0.0
+2026,00-0040298,Andrew Armstrong,WR,KC,10,17.2,1.72,7.0,4.0,0.0
 2026,00-0040311,Theo Wease Jr.,WR,LAC,3,6.7,2.23,5.0,3.0,0.0
 2026,00-0040331,Patrick Herbert,TE,LAC,1,0.0,0.0,0.0,0.0,0.0
 2026,00-0040352,Coleman Owen,WR,GB,5,3.3,0.66,1.0,1.0,0.0
@@ -2337,9 +2337,9 @@ season,player_id,player_name,position,team,games,total_ppr,ppr_per_game,targets,
 2026,00-0040534,Ke'Shawn Williams,WR,ARI,2,0.0,0.0,0.0,0.0,0.0
 2026,00-0040534,Ke'Shawn Williams,WR,CIN,1,0.0,0.0,0.0,0.0,0.0
 2026,00-0040547,Nate Carter,RB,KC,3,0.9,0.3,0.0,0.0,3.0
-2026,00-0040556,Corey Kiner,RB,NE,13,42.0,3.23,2.0,2.0,78.0
+2026,00-0040556,Corey Kiner,RB,NE,14,44.2,3.16,2.0,2.0,83.0
 2026,00-0040563,Efton Chism III,WR,NE,10,52.84,5.28,27.0,20.0,1.0
-2026,00-0040568,Lan Larison,RB,NE,7,14.6,2.09,6.0,4.0,8.0
+2026,00-0040568,Lan Larison,RB,NE,8,14.8,1.85,6.0,4.0,9.0
 2026,00-0040582,Arian Smith,WR,NYJ,2,0.0,0.0,1.0,0.0,0.0
 2026,00-0040583,Woody Marks,RB,HOU,13,108.2,8.32,42.0,28.0,141.0
 2026,00-0040584,Gunnar Helm,TE,TEN,13,82.1,6.32,55.0,38.0,0.0
@@ -2382,15 +2382,15 @@ season,player_id,player_name,position,team,games,total_ppr,ppr_per_game,targets,
 2026,00-0040879,Matthew Hibner,TE,BAL,10,36.9,3.69,18.0,13.0,0.0
 2026,00-0040886,Nicholas Singleton,RB,TEN,5,3.4,0.68,1.0,1.0,9.0
 2026,00-0040887,Josh Cuevas,TE,BAL,11,56.4,5.13,23.0,18.0,0.0
-2026,00-0040890,Cyrus Allen,WR,KC,11,47.2,4.29,26.0,13.0,0.0
+2026,00-0040890,Cyrus Allen,WR,KC,12,49.7,4.14,28.0,14.0,1.0
 2026,00-0040894,Malik Benson,WR,LV,8,2.4,0.3,9.0,2.0,1.0
 2026,00-0040930,Camden Brown,WR,DAL,4,2.9,0.72,2.0,1.0,0.0
 2026,00-0040934,Jordan Hudson,WR,DAL,1,0.0,0.0,1.0,0.0,0.0
 2026,00-0040948,J. Michael Sturdivant,WR,GB,12,19.5,1.62,10.0,6.0,0.0
-2026,00-0040959,Jaydn Ott,RB,KC,5,3.1,0.62,0.0,0.0,8.0
+2026,00-0040959,Jaydn Ott,RB,KC,6,3.1,0.52,0.0,0.0,8.0
 2026,00-0040967,Jacob De Jesus,WR,KC,1,0.0,0.0,0.0,0.0,0.0
 2026,00-0040981,Joe Fagnano,QB,BAL,2,1.64,0.82,0.0,0.0,6.0
-2026,00-0041013,Emmett Johnson,RB,KC,13,146.2,11.25,34.0,31.0,90.0
+2026,00-0041013,Emmett Johnson,RB,KC,14,148.1,10.58,35.0,31.0,94.0
 2026,00-0041027,Jeremiyah Love,RB,ARI,6,53.4,8.9,14.0,11.0,76.0
 2026,00-0041029,Jordyn Tyson,WR,NO,7,60.0,8.57,39.0,28.0,1.0
 2026,00-0041032,Kenyon Sadiq,TE,NYJ,14,86.2,6.16,44.0,33.0,1.0
@@ -2435,7 +2435,7 @@ season,player_id,player_name,position,team,games,total_ppr,ppr_per_game,targets,
 2026,00-0041326,CJ Donaldson,RB,NO,7,18.8,2.69,10.0,8.0,18.0
 2026,00-0041368,Harrison Wallace III,WR,ARI,5,58.3,11.66,33.0,23.0,0.0
 2026,00-0041376,Gregory Desrosiers,RB,NYG,4,3.7,0.93,1.0,1.0,5.0
-2026,00-0041395,Eli Raridon,TE,NE,11,76.1,6.92,33.0,22.0,0.0
+2026,00-0041395,Eli Raridon,TE,NE,12,92.6,7.72,40.0,25.0,0.0
 2026,00-0041397,Kaden Wetjen,WR,PIT,9,0.0,0.0,0.0,0.0,0.0
 2026,00-0041399,CJ Daniels,WR,LA,4,8.4,2.1,8.0,3.0,0.0
 2026,00-0041415,Dean Connors,RB,LA,3,0.0,0.0,0.0,0.0,0.0
